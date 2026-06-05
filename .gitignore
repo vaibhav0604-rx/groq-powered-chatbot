@@ -1,0 +1,7 @@
+# never upload your API key
+.env
+chat_history.txt
+__pycache__/
+*.pyc
+.venv/
+venv/
